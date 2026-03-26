@@ -1,0 +1,63 @@
+:root {
+  --hover-opacity: theme(opacity.90);
+  --active-opacity: theme(opacity.80);
+  --subtext-opacity: theme(opacity.70);
+  --disabled-opacity: theme(opacity.65);
+  --danger-btn: theme(colors.red.600);
+  --danger-btn-hover: theme(colors.red.700);
+}
+:root[data-theme="light"] {
+  --bg: theme(colors.neutral.200);
+  --main-text: theme(colors.neutral.800);
+
+  --panel: theme(colors.white);
+  --panel-header: theme(colors.blue.700);
+  --panel-text: theme(colors.slate.900);
+  --panel-text-secondary: theme(colors.slate.700);
+
+  --border: theme(colors.slate.200);
+
+  --btn: theme(colors.blue.700);
+  --btn-text: theme(colors.neutral.200);
+  --btn-border: theme(colors.blue.500);
+
+  --primary: theme(colors.blue.400);
+  --primary-text: theme(colors.slate.950);
+
+  --danger: theme(colors.red.600);
+  --success: theme(colors.green.600);
+
+  --control-btn: theme(colors.neutral.800);
+
+  --subpanel: theme(colors.neutral.100);
+  --sub-btn: theme(colors.white);
+  --sub-btn-hover: theme(colors.slate.200);
+}
+
+:root[data-theme="dark"] {
+  --bg: theme(colors.slate.950);
+  --main-text: theme(colors.slate.200);
+
+  --panel: theme(colors.slate.900);
+  --panel-header: theme(colors.blue.500);
+  --panel-text: theme(colors.slate.200);
+  --panel-text-secondary: theme(colors.slate.400);
+
+  --border: theme(colors.slate.700);
+
+  --btn: theme(colors.blue.600);
+  --btn-text: theme(colors.white);
+  --btn-border: theme(colors.blue.700);
+
+  --primary: theme(colors.blue.600);
+  --primary-text: theme(colors.slate.100);
+
+  --danger: theme(colors.red.400);
+  --success: theme(colors.green.400);
+
+  --control-btn: theme(colors.white);
+
+  --subpanel: theme(colors.slate.800);
+  --sub-btn: theme(colors.slate.800);
+  --sub-btn-hover: theme(colors.slate.900);
+}
